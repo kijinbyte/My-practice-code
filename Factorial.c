@@ -1,27 +1,22 @@
 #include <stdio.h>
 
-int fac(int a) { // Factorial
+void num(int n) {
 
-    int s = 1;
-
-    for(int i = 1; i <= a; i++) {
-        s *= i;
+    if (n == 0) {
+        return;
     }
+    printf("%d ", n);
+    num(n - 1);
 
-    return s;
+    return;
 }
 
 int main() {
 
     int n;
-    printf("Enter the number: "); // number of terms
+    printf("Enter the number: ");
     scanf("%d", &n);
-
-    int s;
-    for(int i = 0; i <= n; i++) {
-        s = fac(i);
-        printf("The factorial of %d is %d \n", i, s); // print factorials
-    }
+    num(n);
 
     return 0;
 }
