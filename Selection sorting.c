@@ -5,7 +5,7 @@
         
         for (int i = 0; i < n; i++) {
             int min = INT_MAX;
-            int m = a[i];
+            int m = -1;
             int temp;
             for (int j = i; j < n; j++) {
                 if (a[j] < min) {
