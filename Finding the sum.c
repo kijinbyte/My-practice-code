@@ -3,7 +3,7 @@
     void fun(int a[], int n) { // Sort the array in accending order
         
         for (int i = 0; i < n - 1; i++) {
-            for (int j = 0; j < n - 1; j++) {
+            for (int j = 0; j < n - 1 - i; j++) {
                 if (a[j] > a[j + 1]) {
                     int temp;
                     temp = a[j + 1];
